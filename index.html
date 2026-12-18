@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MaNe café &amp; bakery — Ташкент</title>
+<meta name="description" content="Кафе MaNe в Ташкенте: завтраки весь день, супы, салаты, горячее и авторский чай. ул. Муминова 4/2 и пл. Хамида Алимджана 13А.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <span class="word hand">Ma<b>N</b>e</span>
+      <small>café &amp;<br>bakery</small>
+    </a>
+    <nav class="links">
+      <a href="#menu" data-i18n="navMenu">Меню</a>
+      <a href="#delivery" data-i18n="navDelivery">Доставка</a>
+      <a href="#contacts" data-i18n="navContacts">Контакты</a>
+    </nav>
+    <div class="nav-right">
+    <div class="lang" id="lang" role="group" aria-label="Язык">
+      <button type="button" data-lang="ru" lang="ru" aria-label="Русский">RU</button>
+      <button type="button" data-lang="uz" lang="uz" aria-label="O‘zbekcha">UZ</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English">ENG</button>
+    </div>
+    <a href="#book" class="pill wine" data-i18n="bookTable">Забронировать стол</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="tag"><i></i> <span data-i18n="heroTag">Два кафе в Ташкенте</span></span>
+          <h1 class="hand" data-i18n="heroTitle">Вкусное утро<br>начинается <span>в MaNe</span></h1>
+          <p data-i18n="heroText">Кафе в Ташкенте: авторские завтраки, домашние супы, салаты, горячее и авторский чай.</p>
+          <div class="ctas">
+            <a class="pill teal" href="#menu" data-i18n="seeMenu">Смотреть меню</a>
+            <a class="pill wine" href="#book" data-i18n="bookTable">Забронировать стол</a>
+            <a class="pill ghost" href="tel:+998712107007" data-i18n="call">Позвонить</a>
+          </div>
+        </div>
+        <div class="collage">
+          <div class="ph p1"><img src="img/hero/zavtrak.webp" alt=""><span data-i18n="phBreakfast">Завтрак MaNe</span></div>
+          <div class="ph p2"><img src="img/hero/chay.webp" alt=""><span data-i18n="phTea">Авторский чай</span></div>
+          <div class="badge" data-i18n="badge">Завтраки весь день <small>от 30 000 сум</small></div>
+        </div>
+      </div>
+
+      <div class="info">
+        <div><small data-i18n="hours">Часы работы</small><strong data-i18n="hoursWeek">Пн–Сб 08:00&#8288;–&#8288;22:00</strong><strong data-i18n="hoursSun">Вс 10:00&#8288;–&#8288;22:00</strong></div>
+        <div><small data-i18n="addresses">Адреса</small><strong data-i18n="street">ул. Муминова 4/2</strong><strong data-i18n="street2">пл. Хамида Алимджана 13А</strong></div>
+        <div><small data-i18n="phone">Телефон</small><strong><a href="tel:+998712107007">+998 71 210 70 07</a></strong></div>
+        <div><small data-i18n="avgBill">Средний чек</small><strong data-i18n="avgBillValue">≈ 50–90 тыс. сум</strong></div>
+      </div>
+    </div>
+  </div>
+
+  <section id="menu">
+    <div class="wrap">
+      <div class="sh">
+        <h2 class="hand" data-i18n="navMenu">Меню</h2>
+        <p data-i18n="menuText">Описание каждого блюда показано полностью, ничего не обрезано. Полное меню с напитками доступно по кнопке ниже.</p>
+      </div>
+      <div class="tabs" id="tabs"></div>
+      <div class="grid" id="grid"></div>
+      <div class="more"><a class="pill ghost" href="https://manecafe.uz/" target="_blank" rel="noopener" data-i18n="fullMenu">Открыть полное меню →</a></div>
+    </div>
+  </section>
+
+
+  <section id="delivery" style="padding-top:0">
+    <div class="wrap">
+      <div class="deliv">
+        <div>
+          <h2 class="hand" data-i18n="navDelivery">Доставка</h2>
+          <p data-i18n="deliveryText">Любимые блюда MaNe у вас дома или в офисе. Привезём горячим и аккуратно упакованным.</p>
+          <div class="ctas">
+            <a class="pill light" href="tel:+998951507007">+998 95 150 70 07</a>
+          </div>
+        </div>
+        <div class="steps">
+          <div><b data-i18n="howToOrder">Как заказать</b><span data-i18n="howToOrderText">Позвоните нам. Также доступно в сервисах доставки: <span class="todo">уточнить</span></span></div>
+          <div><b data-i18n="deliveryZone">Зона доставки</b><span class="todo" data-i18n="askCafe">уточнить у кафе</span></div>
+          <div><b data-i18n="deliveryTime">Время доставки</b><span class="todo" data-i18n="askCafe">уточнить у кафе</span></div>
+          <div><b data-i18n="deliveryCost">Стоимость и минимальный заказ</b><span class="todo" data-i18n="askCafe">уточнить у кафе</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking" style="padding-top:0">
+    <div class="wrap">
+
+      <div class="box book" id="book">
+        <div><h2 class="hand" data-i18n="bookingTitle">Бронь стола</h2>
+        <p data-i18n="bookingText">Завтрак с друзьями, деловая встреча или ужин. Подтвердим бронь звонком.</p></div>
+        <form class="demo-form">
+          <div class="row2">
+            <label><span data-i18n="name">Имя</span><input required></label>
+            <label><span data-i18n="phone">Телефон</span><input type="tel" placeholder="+998" required></label>
+          </div>
+          <div class="row2">
+            <label><span data-i18n="date">Дата</span><input type="date" required></label>
+            <label><span data-i18n="time">Время</span><input type="time" required></label>
+          </div>
+          <label><span data-i18n="branch">Кафе</span>
+            <select name="branch"><option data-i18n="street">ул. Муминова 4/2</option><option data-i18n="street2">пл. Хамида Алимджана 13А</option></select>
+          </label>
+          <label><span data-i18n="guests">Гостей</span>
+            <select><option>1–2</option><option>3–4</option><option>5–6</option><option data-i18n="guests7">7 и больше</option></select>
+          </label>
+          <button class="pill teal" type="submit" data-i18n="book">Забронировать</button>
+          <div class="ok" data-i18n="bookingOk">Готово! Мы перезвоним для подтверждения.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts" style="padding-top:0">
+    <div class="wrap contacts">
+      <div class="clist">
+        <div class="sh" style="margin:0 0 6px"><h2 class="hand" data-i18n="navContacts">Контакты</h2></div>
+        <a href="https://maps.google.com/maps?q=41.341054,69.336462&z=16" target="_blank" rel="noopener"><small data-i18n="address">Адрес</small><strong data-i18n="fullAddress">Ташкент, ул. Муминова 4/2</strong></a>
+        <a href="https://maps.google.com/maps?q=41.318558,69.294612&z=16" target="_blank" rel="noopener"><small data-i18n="address">Адрес</small><strong data-i18n="fullAddress2">Ташкент, пл. Хамида Алимджана 13А</strong></a>
+        <a href="tel:+998712107007"><small data-i18n="phone">Телефон</small><strong>+998 71 210 70 07</strong></a>
+        <a href="tel:+998951507007"><small data-i18n="mobile">Мобильный</small><strong>+998 95 150 70 07</strong></a>
+        <div><small data-i18n="social">Соцсети</small>
+          <div class="soc">
+            <a class="pill ghost" href="https://www.instagram.com/mane_cafe" target="_blank" rel="noopener">Instagram</a>
+            <a class="pill ghost" href="https://t.me/manecafe" target="_blank" rel="noopener">Telegram</a>
+            <a class="pill ghost" href="https://www.facebook.com/manecafebakery" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+      </div>
+      <div class="map">
+        <div class="map-tabs" id="mapTabs">
+          <button type="button" aria-pressed="true" data-src="https://www.openstreetmap.org/export/embed.html?bbox=69.3290%2C41.3375%2C69.3440%2C41.3445&amp;layer=mapnik&amp;marker=41.341054%2C69.336462" data-i18n="street">ул. Муминова 4/2</button>
+          <button type="button" aria-pressed="false" data-src="https://www.openstreetmap.org/export/embed.html?bbox=69.2871%2C41.3151%2C69.3021%2C41.3221&amp;layer=mapnik&amp;marker=41.318558%2C69.294612" data-i18n="street2">пл. Хамида Алимджана 13А</button>
+        </div>
+        <iframe title="Карта" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=69.3290%2C41.3375%2C69.3440%2C41.3445&amp;layer=mapnik&amp;marker=41.341054%2C69.336462"></iframe>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 MaNe café &amp; bakery</span>
+    <span data-i18n="footer">Демо-концепт главной страницы</span>
+  </div>
+</footer>
+
+<script src="js/menu-data.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
